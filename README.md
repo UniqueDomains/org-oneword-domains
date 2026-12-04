@@ -4,9 +4,9 @@
 
 1,000 real .org one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [66,629 names on .org](https://unique.domains/tld/org); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [68,622 names on .org](https://unique.domains/tld/org); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-24,644 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,336 .org sales in the last 12 months, median $810.
+26,077 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,334 .org sales in the last 12 months, median $810.
 
 Live page: [unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=top_tld_page)
 
@@ -30,28 +30,28 @@ Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kagg
 
 The first 20 rows of the file, in the file's order.
 
-| domain         | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| actuators.org  | resell    | —              | —             | high           | low    | 9      |
-| tournament.org | resell    | —              | —             | high           | low    | 10     |
-| iniquitous.org | available | $6.85          | $11.59        | high           | low    | 10     |
-| clxxx.org      | available | $7.98          | $11.84        | high           | low    | 5      |
-| cultivable.org | available | $6.85          | $11.59        | high           | low    | 10     |
-| charolais.org  | resell    | —              | —             | high           | low    | 9      |
-| buildings.org  | resell    | —              | —             | high           | low    | 9      |
-| agleam.org     | available | $9.99          | $14.99        | high           | low    | 6      |
-| accepts.org    | resell    | —              | —             | high           | low    | 7      |
-| effeminize.org | available | $14            | $18.98        | high           | low    | 10     |
-| tein.org       | resell    | —              | —             | high           | low    | 4      |
-| canidae.org    | resell    | —              | —             | high           | low    | 7      |
-| altering.org   | resell    | —              | —             | high           | low    | 8      |
-| biasing.org    | available | $8.48          | $18.98        | high           | low    | 7      |
-| ecotour.org    | resell    | —              | —             | high           | low    | 7      |
-| dermoid.org    | available | $6.85          | $11.59        | high           | low    | 7      |
-| systems.org    | resell    | —              | —             | high           | medium | 7      |
-| jacamar.org    | available | $8.48          | $18.98        | high           | low    | 7      |
-| terrazzo.org   | resell    | —              | —             | high           | low    | 8      |
-| bookdealer.org | resell    | —              | —             | high           | low    | 10     |
+| domain          | status    | purchase_price | renewal_price | attractiveness | demand | length |
+| --------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| actuators.org   | resell    | —              | —             | high           | low    | 9      |
+| tournament.org  | resell    | —              | —             | high           | low    | 10     |
+| iniquitous.org  | available | $6.85          | $11.59        | high           | low    | 10     |
+| clxxx.org       | available | $7.98          | $11.84        | high           | low    | 5      |
+| cultivable.org  | available | $6.85          | $11.59        | high           | low    | 10     |
+| charolais.org   | resell    | —              | —             | high           | low    | 9      |
+| buildings.org   | resell    | —              | —             | high           | low    | 9      |
+| agleam.org      | available | $9.99          | $14.99        | high           | low    | 6      |
+| accepts.org     | resell    | —              | —             | high           | low    | 7      |
+| effeminize.org  | available | $14            | $18.98        | high           | low    | 10     |
+| tein.org        | resell    | —              | —             | high           | low    | 4      |
+| alamethicin.org | available | $6.85          | $11.59        | high           | low    | 11     |
+| canidae.org     | resell    | —              | —             | high           | low    | 7      |
+| altering.org    | resell    | —              | —             | high           | low    | 8      |
+| biasing.org     | available | $8.48          | $18.98        | high           | low    | 7      |
+| ecotour.org     | resell    | —              | —             | high           | low    | 7      |
+| dermoid.org     | available | $6.85          | $11.59        | high           | low    | 7      |
+| systems.org     | resell    | —              | —             | high           | medium | 7      |
+| jacamar.org     | available | $8.48          | $18.98        | high           | low    | 7      |
+| timballo.org    | available | $8.48          | $18.98        | high           | low    | 8      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 21,945 names in the live list today.
+- The files hold 1,000 rows of the 23,010 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
