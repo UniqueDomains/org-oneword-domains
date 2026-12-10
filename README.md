@@ -1,14 +1,14 @@
-# 34,868 Available One-Word .org Domains
+# 37,519 Available One-Word .org Domains
 
-34,868 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,373 .org sales in the last 12 months, median $819.
+37,519 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,373 .org sales in the last 12 months, median $819.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 34,868 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (6,819 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (52,976 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
+**[See all 37,519 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (7,977 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (56,178 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
 
 **How many one-word .org domains are still available?**
 
-34,868 of the 79,643 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+37,519 of the 82,666 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .org domain cost?**
 
@@ -43,7 +43,9 @@ The first 20 names of the file in alphabetical order.
 | abietin.org       | available | $14            | $14.99        | low    | 7      |
 | abjection.org     | available | $10.79         | $14.99        | low    | 9      |
 | aboveboard.org    | resell    | —              | —             | low    | 10     |
+| abrachia.org      | available | $10.79         | $14.99        | low    | 8      |
 | abundaunce.org    | available | $10.79         | $14.99        | low    | 10     |
+| abwatt.org        | available | $6.85          | $11.59        | low    | 6      |
 | acarpous.org      | available | $6.85          | $11.59        | low    | 8      |
 | acault.org        | available | $14            | —             | low    | 6      |
 | acceleratedly.org | available | $8.48          | $18.98        | high   | 13     |
@@ -51,15 +53,13 @@ The first 20 names of the file in alphabetical order.
 | acclaimers.org    | available | $7.99          | $11.64        | low    | 10     |
 | accoupled.org     | available | —              | —             | low    | 9      |
 | accourages.org    | available | —              | —             | low    | 10     |
-| acetolyze.org     | available | $7.99          | $11.64        | low    | 9      |
 | acquisitor.org    | available | $14            | —             | low    | 10     |
 | actuators.org     | resell    | —              | —             | low    | 9      |
 | adamantly.org     | resell    | —              | —             | low    | 9      |
 | addressor.org     | available | $6.85          | $11.59        | low    | 9      |
+| adermin.org       | available | $6.85          | $11.59        | low    | 7      |
 | adiaphoristic.org | available | $9.99          | $14.99        | low    | 13     |
 | adikar.org        | available | $10.79         | $14.99        | low    | 6      |
-| admirals.org      | resell    | —              | —             | low    | 8      |
-| aeroallergy.org   | available | $14            | —             | low    | 11     |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 36,472 names in the live list today.
+- The files hold 1,000 rows of the 38,532 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
