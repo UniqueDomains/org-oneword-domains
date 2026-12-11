@@ -1,14 +1,14 @@
-# 37,519 Available One-Word .org Domains
+# 39,206 Available One-Word .org Domains
 
-37,519 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,373 .org sales in the last 12 months, median $819.
+39,206 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,379 .org sales in the last 12 months, median $829.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 37,519 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (7,977 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (56,178 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
+**[See all 39,206 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
 
 **How many one-word .org domains are still available?**
 
-37,519 of the 82,666 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+39,206 of the 84,767 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .org domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $6.85, and renews at $11.59.
 
 **What do .org domains sell for?**
 
-2,373 .org sales in the last 12 months, median $819.
+2,379 .org sales in the last 12 months, median $829.
 
 ## Download
 
@@ -40,7 +40,6 @@ The first 20 names of the file in alphabetical order.
 
 | domain            | status    | purchase_price | renewal_price | demand | length |
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abietin.org       | available | $14            | $14.99        | low    | 7      |
 | abjection.org     | available | $10.79         | $14.99        | low    | 9      |
 | aboveboard.org    | resell    | —              | —             | low    | 10     |
 | abrachia.org      | available | $10.79         | $14.99        | low    | 8      |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | adermin.org       | available | $6.85          | $11.59        | low    | 7      |
 | adiaphoristic.org | available | $9.99          | $14.99        | low    | 13     |
 | adikar.org        | available | $10.79         | $14.99        | low    | 6      |
+| advertency.org    | available | $6.85          | $11.59        | low    | 10     |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 38,532 names in the live list today.
+- The files hold 1,000 rows of the 40,828 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
