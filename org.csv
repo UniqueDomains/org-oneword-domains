@@ -8,6 +8,7 @@ id,domain,status,purchase_price,renewal_price,attractiveness,demand,length,regis
 d350e826-dacd-4ed8-8636-c6b33a7170df,tournament.org,resell,,,high,low,10,"GoDaddy.com, LLC",23/04/1999 04:00,01/12/2028 17:46
 fc247d3a-3b91-4edc-bab2-ec6e16034319,coumarate.org,available,8.5,11.2,high,low,9,cloudflare,,
 53c362b3-14c0-4a29-84bb-8e51c3b95abe,clearsome.org,available,8.48,18.98,high,low,9,namecheap,,
+0f22531e-89c6-4e9d-9dee-124c263d37de,paparazza.org,available,10.79,14.99,high,low,9,namesilo,,
 00915071-6caa-434b-96c7-13547f3dd59f,recklessly.org,resell,,,high,low,10,"Sav.com, LLC - 39",14/02/2024 15:15,14/02/2027 15:15
 7c6b37c8-f3a6-4c1b-8608-9e9c0828ff1d,conurbation.org,available,10.79,14.99,high,low,11,namesilo,,
 ec505bf2-bfcd-4052-9e75-8beeb0fdf5cd,iniquitous.org,available,6.85,11.59,high,low,10,spaceship,,
@@ -40,6 +41,7 @@ b82a180b-e261-4b6d-9704-b8b41dbe6396,altering.org,resell,,,high,low,8,"GoDaddy.c
 f7497e1c-9a56-41a2-bc86-c6032964c478,biasing.org,available,8.48,18.98,high,low,7,namecheap,,
 3b2cdb2e-a019-4973-8365-87624cb60117,ecotour.org,resell,,,high,low,7,"GoDaddy.com, LLC",12/05/2023 15:15,12/05/2028 15:15
 2031bf54-b05e-4b34-b75f-f7a9f659ed53,shamefully.org,available,6.85,11.59,high,low,10,spaceship,,
+fc594c57-820e-49b9-9b99-94f2a0c17573,jayrun.org,available,8.5,11.2,high,low,6,cloudflare,,
 c741ea0d-e8cb-4ce6-a455-5f07ff8575a9,dermoid.org,available,6.85,11.59,high,low,7,spaceship,,
 05b6e1a8-a2dc-487b-8967-0bab42d35ee6,systems.org,resell,,,high,medium,7,Dynadot Inc,30/03/1995 05:00,31/03/2034 05:00
 cdfd6b1a-a32f-4d06-981c-8fd239897204,burlesquer.org,available,8.5,11.2,high,low,10,cloudflare,,
@@ -57,6 +59,7 @@ c26faf30-dd44-4b4f-bd43-3ab811ef0440,ufonaut.org,available,10.79,14.99,high,low,
 7f65d531-e246-4c23-a859-6e81bd671ffa,rubberneck.org,available,9.99,14.99,high,low,10,namesilo,,
 d40bd72b-f330-418b-93da-19e670e561e4,readworthy.org,available,8.48,18.98,high,low,10,namecheap,,
 824d9d47-0af6-4dd5-aeb7-5e29a0e12af7,mahayanism.org,available,6.85,11.59,high,low,10,spaceship,,
+b173b053-61a6-4e52-9d05-d8ea2bbc96d6,debonairness.org,available,14,,high,low,12,unstoppable,,
 0c7959f2-73af-48cd-bd55-e18015b9c0ce,suballocate.org,available,6.85,11.59,high,low,11,spaceship,,
 4be51df3-d741-4832-8769-8cddcdf23b09,cooked.org,resell,,,high,medium,6,GoDaddy Online Services Cayman Islands Ltd.,25/06/2002 18:38,25/06/2027 18:43
 7a4b7016-0524-4e80-8237-8c76a3f628d9,topiarist.org,available,8.5,11.2,high,low,9,cloudflare,,
@@ -72,9 +75,9 @@ d3b15d03-6f05-4898-8288-6941923b957d,nonromantic.org,available,6.85,11.59,high,l
 5874b2d9-9338-4f33-a60b-1390c20e9613,aerosolizer.org,available,10.79,14.99,high,low,11,namesilo,,
 97837445-d5a7-4754-bddd-df0fab4ae5a5,frenziedly.org,available,14,11.59,high,low,10,unstoppable,,
 1f802ca9-8a3d-45cf-b430-32d3e2a09e0f,charro.org,resell,,,high,low,6,,,
-345476d4-5a95-47eb-9877-1fa57c0901af,lordships.org,available,,,high,low,9,,,
 769c6613-d5b8-46e0-a122-6e03571af7fa,golosh.org,available,10.79,14.99,high,low,6,namesilo,,
 2437265a-47b5-4ec8-8f13-efde466e0654,fibbing.org,available,9.99,14.99,high,low,7,namesilo,,
+ee69beb9-6381-4e2b-88c5-cfa2fd0729a8,normocapnia.org,available,7.98,18.98,high,low,11,namecheap,,
 4f0afa34-81de-4267-ac68-4a20c0cd8507,missignal.org,available,6.85,11.59,high,low,9,spaceship,,
 21da18a0-f1f0-4461-a5aa-eb656c55d276,documemoir.org,available,7.99,11.64,high,low,10,dynadot,,
 30e3bab6-3e15-4391-a577-97a8cc43eeaa,virino.org,available,6.85,11.59,high,low,6,spaceship,,
@@ -87,6 +90,7 @@ e846eb41-5e5e-401b-9595-b26f0a7fc0b0,shall.org,resell,,,high,low,5,"Network Solu
 00847e57-10a3-48b7-ac2d-73ba4d976c91,helmeted.org,available,14,11.59,high,low,8,unstoppable,,
 c6723a16-41b4-4325-b6f2-4ed49b9c3047,superconductor.org,resell,,,high,low,14,"GoDaddy.com, LLC",15/09/2022 13:15,15/09/2027 13:15
 654acc32-74f2-4e31-8880-c93a05f24f8d,specialised.org,resell,,,high,low,11,"GoDaddy.com, LLC",12/05/2025 18:17,12/05/2027 18:17
+faed8519-cb99-4f27-932c-a2d688096acc,declaratory.org,available,6.85,11.59,high,low,11,spaceship,,
 b8298ec5-2219-4dab-a090-e3f41eb9fcb9,hoist.org,resell,,,high,low,5,"Spaceship, Inc.",13/08/2005 19:00,13/08/2027 19:00
 6cca06d9-858e-4dd2-ab58-b4784a895bc3,xenotoxin.org,available,8.48,18.98,high,low,9,namecheap,,
 49fa47ae-6689-4a99-9d71-b1d64fdc5db1,chosenhood.org,available,7.98,11.84,high,low,10,porkbun,,
@@ -98,6 +102,7 @@ f710c67d-6a98-4e3f-94d2-7b17da24e021,gravedigger.org,resell,,,high,low,11,"GoDad
 2db702a3-1f62-4a94-9a24-7fca24c87415,classrooms.org,resell,,,high,low,10,Dynadot Inc,11/11/1999 22:54,11/11/2027 22:54
 81983a76-f929-4cb6-b3bb-eba5296c9cbd,trackshoe.org,available,10.79,14.99,high,low,9,namesilo,,
 894f44a0-077a-4f5c-8ba8-6f8f6646886b,prefilter.org,available,8.5,11.2,high,low,9,cloudflare,,
+53c3f9b0-c72c-4432-a91c-2b4af5eef4c3,kebbuck.org,available,8.5,11.2,high,low,7,cloudflare,,
 a0aed72f-24a0-4861-894b-c349e356fb9e,soiler.org,available,6.85,11.59,high,low,6,spaceship,,
 e5709727-de86-4aee-9f56-891cf4ee4a8a,fancie.org,available,6.85,11.59,high,low,6,spaceship,,
 56c71421-6c44-48c1-b476-45580395243d,adikar.org,available,10.79,14.99,high,low,6,namesilo,,
@@ -106,7 +111,7 @@ e5709727-de86-4aee-9f56-891cf4ee4a8a,fancie.org,available,6.85,11.59,high,low,6,
 a69ea81e-1df1-451e-8055-f67ba8db1f08,boymode.org,available,6.85,11.59,high,low,7,spaceship,,
 475cbb43-416c-44c1-92f7-1ab3131baac5,equivocate.org,resell,,,high,low,10,,,
 50eecb7e-15a5-404f-89c6-1977b9f452ee,peroxidize.org,available,8.48,18.98,high,low,10,namecheap,,
-d9610d46-8dcd-4386-b190-103df06f474a,unfriend.org,resell,,,high,low,8,,,
+d9610d46-8dcd-4386-b190-103df06f474a,unfriend.org,resell,,,high,low,8,"Network Solutions, LLC",01/11/2017 14:30,01/11/2027 14:30
 e1564cc1-03df-4971-b83c-494781a7fbfa,undersaturated.org,available,6.85,11.59,high,high,14,spaceship,,
 a3083f8c-8fc2-4f4b-bba7-228b586e6840,ridgling.org,available,6.85,11.59,high,low,8,spaceship,,
 650fc37b-cc5a-47a8-a4b2-cce6f346ffd3,carbonatation.org,available,,,high,low,13,,,
@@ -152,7 +157,9 @@ f62b5ec7-e755-40ee-bc6e-714cdfbc45a6,vidphone.org,available,8.5,11.2,high,low,8,
 307ecead-3b13-433e-8459-335bba60813b,earl.org,resell,,,high,low,4,"GoDaddy.com, LLC",30/07/1998 04:00,29/07/2027 04:00
 4dd017db-558e-46b1-8d68-83ca41d92314,ringbolt.org,available,10.79,14.99,high,low,8,namesilo,,
 8e443b32-4bfc-4954-b11f-c02e1c05abcb,lobo.org,resell,,,high,medium,4,"GoDaddy.com, LLC",15/12/1996 05:00,14/12/2027 05:00
+8b763738-e553-4bdf-95c7-d3c975644595,flowerpetal.org,available,6.85,11.59,high,low,12,spaceship,,
 f011bc47-a2a1-4c1b-804c-74d96d898961,upper.org,resell,,,high,low,5,Dynadot Inc,21/10/2024 15:15,21/10/2028 15:15
+6aa8535b-1f24-4206-aef9-1dd10463bb6b,nonauction.org,available,14,,high,low,10,unstoppable,,
 a091a6be-c36e-4cb4-9e40-e2d12cb01788,sunbake.org,available,8.5,11.2,high,low,7,cloudflare,,
 5ad83a02-2adf-44df-9f5c-3fd4a5c53e96,minisode.org,available,10.79,14.99,high,low,8,namesilo,,
 790b7f00-4e48-4463-8a37-fec4236d8ddf,parapowerlift.org,available,14,,high,low,13,unstoppable,,
@@ -202,6 +209,7 @@ abedd851-9073-4ce2-a2af-42a3ea9e5035,balanidae.org,available,7.98,18.98,high,low
 c000ce28-ccde-42e8-aaed-6dbcf71f05e0,hoses.org,resell,,,high,low,5,,,
 32fc0bb6-ae7d-4618-ad11-5ab4bdfcc1a6,fremdling.org,available,6.85,11.59,high,low,9,spaceship,,
 ed9b8689-0b06-475a-9a47-ca04f833bf2f,unscissored.org,available,,,high,low,11,,,
+d3b47097-2a3d-458e-b960-9a11e0805f29,spermaceti.org,available,8.5,11.2,high,low,10,cloudflare,,
 994b0a12-2dec-49e3-8289-697a27023b11,promgoer.org,available,6.85,11.59,high,low,8,spaceship,,
 be9268dc-c249-40fd-a2d0-798c904ef6cd,hides.org,resell,,,high,low,5,"GoDaddy.com, LLC",27/10/2003 14:41,27/10/2027 14:41
 9448cc20-4141-4d7a-806e-531d73497787,exarchate.org,available,8.48,18.98,high,low,9,namecheap,,
@@ -218,6 +226,7 @@ d12324ba-1e15-4386-9625-db9a6e011e0b,desponsory.org,available,8.5,11.2,high,low,
 97d31fb7-208c-4ba3-8f7c-8031f1731359,sacrebleu.org,resell,,,high,low,10,Dynadot Inc,15/03/2026 17:00,15/03/2027 17:00
 1253d6e7-ffb2-4ec8-aaf1-d227f2cacc19,bipa.org,resell,,,high,low,4,"GoDaddy.com, LLC",06/12/2002 07:18,06/12/2027 07:18
 b8afb5b1-7cf5-4e79-b2d8-2d2b488e14ff,alkalinize.org,available,6.85,11.59,high,low,10,spaceship,,
+b9350905-4428-4776-9dcc-993f6f0912a2,carbamide.org,resell,,,high,low,9,,,
 0426d01e-53e9-4d29-bbf5-bd511b436982,rosehead.org,available,7.99,11.64,high,low,8,dynadot,,
 7d4a113a-e0f9-40fd-988d-7cd52fd00cae,farinaceous.org,available,8.5,11.2,high,low,11,cloudflare,,
 9b50dff4-fd6f-4105-9b3b-97eeed1f65b1,loanshift.org,available,7.99,11.64,high,low,9,dynadot,,
@@ -235,6 +244,7 @@ accfff28-113f-401d-8329-577000ad3052,nwr.org,resell,,,high,low,3,1API GmbH,02/11
 654c2864-3054-41e9-8114-003cae317caa,nuptialize.org,available,9.99,14.99,high,low,10,namesilo,,
 4652c3fb-c3ac-4148-b3c3-5c400125f71f,forecaster.org,resell,,,high,low,10,"GoDaddy.com, LLC",22/08/2004 18:56,22/08/2031 18:56
 68fda418-f605-4a01-8c4d-9f5c6cc43c67,subaquatics.org,available,,,high,low,11,,,
+9848e383-ad9b-4cc5-8f4d-6b92197b69f8,excarnation.org,available,7.98,18.98,high,low,11,namecheap,,
 0e44e070-9106-4e44-86e9-7e0c9ef58b7f,hellameter.org,available,8.5,11.2,high,low,10,cloudflare,,
 918aa907-4b79-4b22-a240-92c96d4e7fe4,reciprocate.org,resell,,,high,low,11,"GoDaddy.com, LLC",12/05/2004 04:07,12/05/2028 04:07
 8edd7262-e849-41c9-8d04-2346c8d7b158,glipizide.org,available,8.5,11.2,high,low,9,cloudflare,,
@@ -251,6 +261,7 @@ bbfee6df-e14e-4553-b311-46b75a975429,queltehue.org,available,8.5,11.2,high,low,9
 69319a42-d185-410b-bc43-5f0372772ca9,everting.org,available,6.85,11.59,high,low,8,spaceship,,
 df20d1da-e107-4924-90f6-6f4d5297dd28,suboscine.org,available,10.79,14.99,high,low,9,namesilo,,
 5ede87e0-e502-4bb9-9526-5aace67be4e5,milkstone.org,available,6.85,11.59,high,low,9,spaceship,,
+fbce4a05-002c-4346-a309-8e1e7bb822da,cheilitis.org,available,10.79,14.99,high,low,9,namesilo,,
 64efb372-d9da-43f5-8020-dd5155224df0,nitpicking.org,available,10.79,14.99,high,low,10,namesilo,,
 c2b26260-d2e7-4817-ae39-5c569ecae4bc,obelise.org,available,10.79,14.99,high,low,7,namesilo,,
 b3416c15-b489-482d-aca5-9efb47e38afc,uppity.org,resell,,,high,low,6,"GoDaddy.com, LLC",08/10/2014 14:30,08/10/2027 14:30
@@ -289,6 +300,7 @@ f577d86a-d64c-4cd3-94f2-8bafe2d6e6a6,djellaba.org,available,9.99,14.99,high,low,
 f52eb346-c399-4d6c-9528-7dc89d4306aa,parcook.org,available,7.99,11.64,high,low,7,dynadot,,
 1f7fa7d9-8300-41ce-a2b0-cb7a52453777,expression.org,resell,,,high,low,10,"GoDaddy.com, LLC",20/07/1994 04:00,19/07/2027 04:00
 b4009f4c-a651-4960-8e1b-1747db8cb711,superlimit.org,available,6.85,11.59,high,low,10,spaceship,,
+d48419b9-2eb1-45a3-8a56-c307175055b8,sourpuss.org,resell,,,high,low,8,,,
 e4f1f526-c5f9-4a0e-bf06-8c8896c8935d,wailful.org,available,10.79,14.99,high,low,7,namesilo,,
 cba0ca4b-0805-41ac-ac83-688fa1dc2b0e,wencher.org,available,6.85,11.59,high,high,7,spaceship,,
 eab413c4-5ccb-4f3d-8284-468ecde121d2,pooh.org,resell,,,high,low,4,"GoDaddy.com, LLC",31/10/1998 05:00,30/10/2027 05:00
@@ -302,6 +314,7 @@ e2a5d051-a20f-4d6a-aac5-bf0101044ca0,qugate.org,available,8.48,18.98,high,low,6,
 2b768c5e-bb49-4a44-8927-c6385e02375f,browsewrap.org,available,6.85,11.59,high,low,10,spaceship,,
 f9386b83-d269-4d33-be46-17d98e37ac53,airer.org,available,6.85,11.59,high,low,5,spaceship,,
 9f3f3ab6-7269-45f0-bd7a-a68ca1d158fd,khapol.org,available,6.85,11.59,high,low,6,spaceship,,
+e2b7d475-9be4-497e-b762-1ea498847a1a,nonreversal.org,available,6.85,11.59,high,low,11,spaceship,,
 1d679489-e127-4227-a523-7e5729d6d087,bedewed.org,available,6.85,11.59,high,low,7,spaceship,,
 1405b197-31cc-4d85-8afd-466acfe1b05d,freehearted.org,available,8.5,11.2,high,low,11,cloudflare,,
 969e66d4-0e43-4485-ae71-22ccf4734099,trifoliate.org,available,10.79,14.99,high,low,10,namesilo,,
@@ -310,9 +323,11 @@ f9386b83-d269-4d33-be46-17d98e37ac53,airer.org,available,6.85,11.59,high,low,5,s
 ca4109d2-14db-4ba2-bed1-369f5c9c5511,prophylactic.org,resell,,,high,low,12,,,
 f4a89858-fa58-437a-8d17-302623f694a6,correlograph.org,available,14,,high,low,12,unstoppable,,
 2bf1392d-3bab-46b6-80cc-f920a002445c,samaras.org,resell,,,high,low,7,Unstoppable Domains Inc.,10/05/2022 14:33,10/05/2027 14:33
+17838cec-4d07-4ca2-9278-d76dbce71116,mopboard.org,available,14,14.99,high,low,8,unstoppable,,
 ee239c77-e56b-4d9c-ad0b-03c9be284f9d,adamantly.org,resell,,,high,low,9,"GoDaddy.com, LLC",13/09/2013 20:00,13/09/2027 20:00
 e25a31f6-a7e2-4b60-b184-34a55ebc09d3,miniputt.org,available,14,11.64,high,low,9,unstoppable,,
 283b0268-15e2-4609-bb9a-5ff737cacd78,fuzz.org,resell,,,high,low,4,,,
+7e0e54ce-5a77-44f8-867f-025d0bd6f975,viceroydom.org,available,8.5,11.2,high,low,10,cloudflare,,
 e9448138-190c-499b-b159-e83f8de7e9dd,excoworker.org,available,7.99,11.64,high,low,11,dynadot,,
 6115ece5-0d31-429f-9c7f-bbefbc44a09e,maxim.org,resell,,,high,low,5,Dynadot Inc,18/05/1998 04:00,17/05/2028 04:00
 67fb05b3-b47a-4ffe-a94b-de16e866af91,triphoton.org,available,6.85,11.59,high,low,9,spaceship,,
@@ -324,6 +339,7 @@ bd007086-3ccd-4e92-a1b8-3c4fed74f005,unwooded.org,available,10.79,14.99,high,low
 b954a3ef-0959-4a35-a776-9cec8c66913c,varnisher.org,available,14,,high,low,9,unstoppable,,
 8ceb7a42-c675-44d6-baf2-bbbdc31a7f12,tattily.org,available,14,18.98,high,low,7,unstoppable,,
 84d6d619-dbe1-4d2c-af9f-fc2cb6b98968,conjugator.org,available,6.85,11.59,high,low,10,spaceship,,
+957d8a0f-4c2e-4da0-bfdf-3d20f553cf74,transretinal.org,available,6.85,11.59,high,low,12,spaceship,,
 91af83e1-ae1c-45b2-8731-52e6598114e8,phenacetin.org,available,8.5,11.2,high,low,10,cloudflare,,
 b7347799-bcae-4e6d-8f21-5a297e1e8bf3,lasiurus.org,available,7.99,11.64,high,low,8,dynadot,,
 f5f2b0a4-78b4-41a1-b804-0fcd920eb08f,undoctored.org,available,6.85,11.59,high,low,10,spaceship,,
@@ -352,7 +368,7 @@ e01d98b8-6bc4-4dcd-bbaf-725ee8963190,trunks.org,resell,,,high,low,6,,,
 718cdc72-ef9b-4acb-9f27-2ab7e84b1c42,pieta.org,resell,,,high,low,5,,,
 d469c994-659a-47c9-9934-03b7074998b4,papalise.org,available,10.79,14.99,high,low,8,namesilo,,
 7239ce78-c6f6-44a3-9d0e-d3ddb2177653,frankfurter.org,resell,,,high,low,11,"GoDaddy.com, LLC",16/08/2020 14:30,16/08/2027 14:30
-6a4d5433-2889-4cfa-ade3-8cde9afb8f12,waterloo.org,resell,,,high,low,8,"Sea Wasp, LLC",11/12/2008 14:30,11/12/2027 14:30
+6a4d5433-2889-4cfa-ade3-8cde9afb8f12,waterloo.org,resell,,,high,medium,8,"GoDaddy.com, LLC",11/12/2008 14:30,11/12/2028 14:30
 4083089f-1155-43a1-864c-3584ac8bbb66,chivvier.org,available,8.48,18.98,high,low,8,namecheap,,
 6a9ca11d-bd68-4bc5-8308-b0cd95991c96,warchalker.org,available,10.79,14.99,high,low,10,namesilo,,
 0c701cd8-c759-41d7-a110-2f45c586d3cf,saneness.org,available,8.48,18.98,high,low,8,namecheap,,
@@ -423,10 +439,12 @@ d6fd6889-c2e9-4260-b1b9-8330889e96b3,cousinry.org,available,6.85,11.59,high,low,
 f13ab3b0-e70f-4978-9338-bdd2370cac73,fivepence.org,available,14,,high,low,9,unstoppable,,
 3a0f8d9f-e6bb-4dbe-88d9-cc068b76fde3,underclothe.org,available,10.79,14.99,high,low,11,namesilo,,
 a8c2b01e-896d-49ad-9c97-8cc46bd25f44,unmilitary.org,available,10.79,14.99,high,low,10,namesilo,,
+603335a5-8ca4-4a39-a2e4-bec9cc8e1051,prelacy.org,available,7.49,15.99,high,low,7,godaddy,,
 870a13fb-6109-4cf6-8a61-0624783c7746,postcreole.org,available,10.79,14.99,high,low,10,namesilo,,
 52a34971-445f-47db-a568-2b5604ca0063,zehnbein.org,available,10.79,14.99,high,low,8,namesilo,,
 28994070-0328-4cd6-9159-b2ccf31fad0c,limerick.org,resell,,,high,medium,8,"GoDaddy.com, LLC",12/02/2003 08:05,12/02/2027 08:05
 091e0d01-bf63-4263-a6d6-7fcffb490fb6,ostreaphile.org,available,8.48,18.98,high,low,11,namecheap,,
+339461a7-1933-4a79-b28e-58fff8cd76b1,museography.org,available,6.85,11.59,high,low,11,spaceship,,
 3a3eff2e-8428-4cb0-aa39-0322dfde65d0,hymnical.org,available,,,high,low,8,,,
 ffb9bdb1-2f9b-4b40-a522-eae7615ccb7d,minced.org,resell,,,high,low,6,,,
 a582d716-2c6e-4a73-a43b-26efe913b75f,grandpap.org,available,14,,high,low,8,unstoppable,,
@@ -438,10 +456,12 @@ bc4f16f1-6dd0-419c-8c27-1742720af719,logarithmise.org,available,10.79,14.99,high
 5cf068a8-9016-44dd-bd7a-ea59101c5370,singled.org,available,8.5,11.2,high,low,7,cloudflare,,
 bb33665f-a1b7-4f50-afb7-dda8ca52ccfa,sojourner.org,resell,,,high,medium,9,,,
 7796b8e2-3ff3-4a0e-9439-5b85f88ab5ce,profiteer.org,resell,,,high,low,9,,,
+1ccccf30-d488-4c39-99de-1f18c1aca3f8,ostium.org,resell,,,high,low,6,,,
 03cc0694-545c-473d-83e1-196307fe91be,repayer.org,available,6.85,11.59,high,low,7,spaceship,,
 07e9c4b4-60af-4e84-975d-36759c818a45,fireroom.org,available,10.79,14.99,high,low,8,namesilo,,
 a1c43e53-7f7e-4be8-b812-07743055d4e2,protected.org,resell,,,high,medium,9,"GoDaddy.com, LLC",19/05/2000 16:23,19/05/2027 16:23
 77721448-7b0e-4140-b843-6b8f6456b48d,piroque.org,available,10.79,14.99,high,low,7,namesilo,,
+0c9f4d5a-5145-4f95-8697-f4a2e53a9f7d,poshocrat.org,available,10.79,14.99,high,low,9,namesilo,,
 6ce4592b-d5bf-42aa-b233-733ff0d61599,synchicity.org,available,9.99,14.99,high,low,10,namesilo,,
 235781ee-abe7-471b-abae-a53de2480914,finalized.org,resell,,,high,low,9,"GoDaddy.com, LLC",22/03/2021 04:10,22/03/2027 04:10
 3990a145-4073-4f51-b1c1-34c64819b0a9,monotony.org,resell,,,high,low,8,"GoDaddy.com, LLC",19/04/2024 15:15,19/04/2027 15:15
@@ -453,6 +473,7 @@ f972e4a5-94d4-4203-a585-f635bc8c0b1e,ameiurus.org,available,7.99,11.64,high,low,
 58d9d047-c9d9-454d-b7a3-aed4262f3094,resentful.org,resell,,,high,low,9,DropCatch.com 1349 LLC,20/05/2026 15:15,20/05/2027 15:15
 3bfe189e-b410-4391-9c8c-ad09b386a3b1,caveolin.org,available,14,,high,low,8,unstoppable,,
 5dbe1bf9-08c1-43e7-8a05-680b3af1c087,gravidity.org,available,6.85,11.59,high,low,9,spaceship,,
+3519efc2-d118-4524-81b7-69e161b1cceb,beerwurst.org,available,10.79,14.99,high,low,9,namesilo,,
 a473089c-67b1-4760-9db4-9dd1f8e225c7,bluft.org,available,10.79,14.99,high,low,5,namesilo,,
 5a3dc9fa-fdc9-4ce1-986d-59a11d17f232,nodulin.org,available,14,,high,low,7,unstoppable,,
 180c3425-2915-495b-8ebc-a4c63429c18c,gymslip.org,available,10.79,14.99,high,low,7,namesilo,,
@@ -471,7 +492,7 @@ ab1ddb02-0c46-48c2-8e7d-2084beb2ca3a,molt.org,resell,,,high,high,4,"NameSilo, LL
 340b47b1-bf9b-407c-af6b-282362ffb549,nanotrap.org,available,10.79,14.99,high,low,8,namesilo,,
 19d6f979-965e-4567-a695-d7139632e490,basis.org,resell,,,high,low,5,Unstoppable Domains Inc.,27/03/1997 05:00,28/03/2027 05:00
 5a413497-a740-4187-affc-4d46a4490642,anteflexion.org,available,6.85,11.59,high,low,11,spaceship,,
-61af0593-c440-47b6-bbc4-317e38749636,basecoat.org,available,8.5,11.2,high,low,8,cloudflare,,
+61af0593-c440-47b6-bbc4-317e38749636,basecoat.org,available,10.79,14.99,high,low,8,namesilo,,
 2d97fa68-451d-44ce-99fb-eb1d2e58b398,through.org,resell,,,high,low,7,"GoDaddy.com, LLC",23/12/2002 22:37,23/12/2028 22:37
 e8cc9419-cce9-437a-9b77-9240fa098626,reforger.org,resell,,,high,low,8,,,
 72f911f8-cd4c-423f-b2b4-4d71495e6b8d,correlating.org,available,,,high,low,11,,,
@@ -520,11 +541,13 @@ a6cf9810-e3c2-4373-83e4-eed4e3489cfa,mercerised.org,available,6.85,11.59,high,lo
 596ae870-cabc-4dad-8d12-5bf9d1221e79,fingerprintability.org,available,,,high,low,18,,,
 6e664a27-a17a-4387-be92-33268426057b,overgenerate.org,available,10.79,14.99,high,low,12,namesilo,,
 1abc720b-ee4b-44f2-acd8-62763dd89241,mundanely.org,available,7.99,11.64,high,low,9,dynadot,,
+02acaf0e-e569-4bb3-85ab-886104e97625,shantytown.org,resell,,,high,low,10,,,
 bd353e74-4d97-487b-b13c-a52a6ddd495f,marbelise.org,available,7.99,11.64,high,low,9,dynadot,,
 b63c7853-a69e-4219-b974-1e401ae68d1c,alliterate.org,available,14,11.64,high,low,10,unstoppable,,
 2863e13c-4a67-4be7-9a54-a8783f5eaaa6,superhump.org,available,8.5,11.2,high,low,9,cloudflare,,
 05038095-f37e-4bf3-a784-21f12accc86d,glaciate.org,available,6.85,11.59,high,low,8,spaceship,,
 9b25bd33-67a5-4f09-83f2-a860ea2add34,doubtfully.org,available,8.5,11.2,high,low,10,cloudflare,,
+a916dbbc-3b4e-40da-a135-e118d1b81171,scrounger.org,available,10.79,14.99,high,low,9,namesilo,,
 da945df8-ee28-4240-90e5-fdf1c97d503b,subclique.org,available,6.85,11.59,high,low,9,spaceship,,
 99dce6e4-cdd1-4114-9425-581e15ec1cc5,argentate.org,available,10.79,14.99,high,low,9,namesilo,,
 3b67dc4f-a323-41f3-9cde-7f9260909dfa,zambuco.org,available,6.85,11.59,high,low,7,spaceship,,
@@ -593,6 +616,7 @@ db753cdb-16f7-4473-895d-a1cd232662d9,liveaboard.org,resell,,,high,low,10,,,
 55873638-3fac-4f58-ad01-804494d81e95,hostelrie.org,available,8.5,11.2,high,low,9,cloudflare,,
 e816a186-2914-41e4-8d09-590618fb2581,lumpatious.org,available,14,,high,low,10,unstoppable,,
 62d86cba-0513-44ea-be6f-db31bc7ae98d,mesomorphy.org,available,8.48,18.98,high,low,10,namecheap,,
+c6d87a82-ad8a-4bc9-8f06-34f45bf91b29,salpinctes.org,available,10.79,14.99,high,low,10,namesilo,,
 324ac2b5-f2e8-4ffc-b8ea-1d6d4c70d181,witnessing.org,resell,,,high,low,10,Dynadot Inc,29/03/2000 13:42,29/03/2027 13:42
 08707600-1ad5-48b6-9440-2f4e366c5567,nodulate.org,available,7.99,11.64,high,low,8,dynadot,,
 e51c91fc-8eba-497d-8898-e9d67e3f2f37,sugartime.org,available,14,,high,low,9,unstoppable,,
@@ -610,6 +634,7 @@ ca23caf0-a6b0-431c-ac2c-87b3a9269801,plage.org,resell,,,high,low,5,,,
 bb654183-62ed-49af-aa01-4394b8a5147a,topsyturn.org,available,6.85,11.59,high,low,9,spaceship,,
 0c72cc56-68ac-49fb-b0ab-0d3381e293cc,repositing.org,available,14,,high,low,10,unstoppable,,
 0066f7bb-1151-487a-8006-45a7ff25d358,frightened.org,resell,,,high,low,10,"GoDaddy.com, LLC",23/11/2006 18:49,23/11/2027 18:49
+57ba3235-c3fe-464d-a8a7-2177d90bd1fa,nonleaf.org,available,8.5,11.2,high,low,7,cloudflare,,
 f894e4f4-d9ad-4f1c-b4fa-75e7b496acbe,spaghettify.org,available,6.85,11.59,high,low,11,spaceship,,
 6894b433-48b1-4616-a6df-6cf11325a55d,phlebolith.org,available,7.98,11.84,high,low,10,porkbun,,
 877b6ddc-bc6a-4f23-a00e-68514ca0f9d1,cuttie.org,available,6.85,11.59,high,low,6,spaceship,,
@@ -646,6 +671,8 @@ c667ef99-e59f-4d6c-b852-f7e9b0ea5734,rescaling.org,available,7.99,11.64,high,low
 57ec507f-e846-48a6-9216-1298a4417140,preincubated.org,available,8.5,11.2,high,low,12,cloudflare,,
 084dd142-2bd9-45b5-b4d8-e6b08e354fb6,valknot.org,available,8.5,11.2,high,low,7,cloudflare,,
 5988568d-c73a-4bc6-a50b-c35ad64d56b7,micromass.org,available,14,,high,low,9,unstoppable,,
+418dba78-6ee7-4dd1-ba74-4e39e5ca0e6d,baptistery.org,available,10.79,14.99,high,low,10,namesilo,,
+cf911c84-74d3-48ac-9d20-96367d5b707a,brothered.org,available,6.85,11.59,high,low,9,spaceship,,
 2b5f10e6-bc50-4f8f-867b-06de677d3c0d,stinks.org,resell,,,high,low,6,,,
 e43b6974-cece-421d-b97f-c64362410b34,clotheshorses.org,available,,,high,low,13,,,
 bcc37cbf-19af-4330-b6cf-dcfe4cbb449f,guiltiness.org,available,10.79,14.99,high,low,10,namesilo,,
@@ -664,6 +691,7 @@ a7bfc297-a707-46f1-8f3d-e11c6366197e,prebuffer.org,available,10.79,14.99,high,lo
 a413a0dd-d189-462d-a6b4-f5776f8e2112,inflaton.org,available,10.79,14.99,high,low,8,namesilo,,
 8bed8fcd-da00-4497-9921-fa583fdb858e,reboring.org,available,14,,high,low,8,unstoppable,,
 2146d0f6-5f43-4569-b0c8-602f614103c7,mandamento.org,available,14,,high,low,10,unstoppable,,
+158399e2-22bf-4e2f-9545-fa9c2883cc34,hedeoma.org,available,6.85,11.59,high,low,7,spaceship,,
 84fb4665-eaf4-451c-9893-de89c41084d4,educamate.org,available,14,,high,low,9,unstoppable,,
 55406c03-e70a-43c7-b0d6-e39c423cbea5,familial.org,resell,,,high,low,8,"GoDaddy.com, LLC",04/09/2023 15:15,04/09/2028 15:15
 c1a67279-d33b-4e2a-8fbc-e795269b6782,hotpresser.org,available,,,high,high,11,,,
@@ -674,6 +702,7 @@ d951dc84-7140-4d65-a421-e4e023df9c10,appreciatingly.org,available,8.5,11.2,high,
 d7fd5a75-0928-4af1-a751-782e64e39a43,cymule.org,available,14,,high,low,6,unstoppable,,
 723b0b62-783f-4773-a36f-75b6ce5e169e,scampo.org,available,10.79,14.99,high,low,6,namesilo,,
 15828474-9be7-405d-a84a-f6f39b51be18,scalarise.org,available,6.85,11.59,high,low,9,spaceship,,
+c037db47-4bc7-47ca-bbba-d2d4a13a71d0,reburying.org,available,7.49,15.99,high,low,9,godaddy,,
 922f0bea-8aad-4856-a0ca-67b25e388ac1,defile.org,resell,,,high,low,6,"Sea Wasp, LLC",18/03/2002 00:51,18/03/2028 00:51
 04e1d838-83b3-464f-966f-768bafea6e74,childlikeness.org,available,14,,high,low,13,unstoppable,,
 52dcbdc7-1933-43a7-bf67-d1c1589cf0c8,accourages.org,available,,,high,low,10,,,
@@ -699,17 +728,21 @@ c914b6b4-0033-4b2f-9e48-9cf8108efb67,demorify.org,available,6.85,11.59,high,low,
 41c960c4-a770-4a5a-b528-025d74f4ae81,basherts.org,available,,,high,low,8,,,
 1d780c34-a913-4d1e-a9de-f5d1ca025e56,erodible.org,available,10.79,14.99,high,low,8,namesilo,,
 1f9e7b8a-be0a-4ef8-bf31-7db17f7814f2,initiand.org,available,10.79,14.99,high,low,8,namesilo,,
+020415a7-496a-49e8-bc2d-e2667c3bdcc6,antivaxxing.org,available,10.79,14.99,high,low,12,namesilo,,
 ae4bbe1b-9197-456a-806d-75c6bfb2fb3a,highleg.org,available,7.99,11.64,high,high,7,dynadot,,
 35ad0633-2fb2-475a-82f4-e131fecbd1a5,forecharge.org,available,9.99,14.99,high,low,10,namesilo,,
 4ded86da-ae22-4fb3-b84b-2c1c1d8f0b4c,gameland.org,resell,,,high,medium,8,"NameCheap, Inc.",10/09/2017 18:43,10/09/2027 18:43
-efb179cb-3fa9-43ee-a996-d17fe370b41f,bobcat.org,resell,,,high,low,6,Key-Systems GmbH,20/02/2004 19:43,20/02/2027 19:43
+efb179cb-3fa9-43ee-a996-d17fe370b41f,bobcat.org,resell,,,high,medium,6,Key-Systems GmbH,20/02/2004 19:43,20/02/2027 19:43
 60e13443-4b02-489a-8bb4-1d382d78087a,upcomer.org,available,7.99,11.64,high,low,7,dynadot,,
 ed761fab-d1d4-4874-a906-c86b2201e698,joylessly.org,available,14,18.98,high,low,9,unstoppable,,
 6ff62187-6f74-4e5e-b737-fad10c39b4c8,untoasted.org,available,6.85,11.59,high,low,9,spaceship,,
 caf47fb1-c347-4c4e-8c3d-ed9a903c5584,layette.org,available,6.85,11.59,high,low,7,spaceship,,
 b7c6809b-b6c4-4169-8a06-dcd8588dc7ef,limnocyonine.org,available,10.79,14.99,high,low,12,namesilo,,
+2fbdb901-59f7-4835-aba1-4c9537faacb1,tabability.org,available,7.99,11.64,high,low,10,dynadot,,
 12123d3b-5cb0-42ce-bcb4-8d3808dcab92,appraisee.org,available,14,,high,low,9,unstoppable,,
+9920a1d3-d157-4cad-b88f-271dc976c62b,painscore.org,available,10.79,14.99,high,low,10,namesilo,,
 de374a77-4df0-4a55-8f18-50f458db8691,pacifying.org,available,,,high,low,9,,,
+57691386-e61f-450b-ad52-20dca6ac62b2,dubbin.org,available,7.98,18.98,high,low,6,namecheap,,
 48601df0-a672-4322-8eec-25bd79e9d2fb,inspections.org,resell,,,high,low,11,,,
 4f0a9907-cbab-492c-a589-e2784989ce7f,abundaunce.org,available,10.79,14.99,high,low,10,namesilo,,
 35cee90b-9582-484b-bf07-cfd292fe6d54,scalpe.org,available,10.79,14.99,high,low,6,namesilo,,
@@ -721,6 +754,7 @@ c7e88d0c-777b-4ff3-85b8-fdd5ddec0a6a,darkhaired.org,available,8.48,18.98,high,lo
 6021bd75-d281-453c-bc03-a6f5d3fea5cd,clownishness.org,available,14,,high,low,12,unstoppable,,
 c43d6eb9-15a5-4dd1-af8a-8f02c733f06e,credible.org,resell,,,high,low,8,Dynadot Inc,02/10/2004 18:50,02/10/2027 18:50
 9e92554b-d287-4f43-b853-258748e13fda,chickeny.org,available,6.85,11.59,high,high,8,spaceship,,
+5b2ddebb-11ce-4cbe-9ce2-d5ac71926347,psionic.org,resell,,,high,low,7,,,
 089774f0-917b-43bd-aed0-7b4ec7627ea1,traduce.org,resell,,,high,low,7,"Spaceship, Inc.",26/08/2020 12:18,26/08/2027 12:18
 75642bc1-8000-4076-8959-c271e37c8637,hyperimmune.org,available,6.85,11.59,high,low,11,spaceship,,
 1c349c64-862a-428d-a405-84ad44906e9b,chifforobe.org,available,7.99,11.64,high,low,10,dynadot,,
@@ -744,7 +778,7 @@ e5757d52-6d57-439e-8a09-3d851c14875f,overorder.org,available,14,,high,low,9,unst
 881a1918-91ef-44b9-a101-315d3ec3b6bb,bane.org,resell,,,high,medium,4,"Spaceship, Inc.",06/03/2000 15:43,06/03/2027 15:43
 4d4735e8-faab-4f9f-8976-d1007511b1fb,hypersecrete.org,available,6.85,11.59,high,low,12,spaceship,,
 9ef6e75f-0c31-4cfe-8e52-139d81a969aa,rainy.org,resell,,,high,medium,5,"GoDaddy.com, LLC",20/08/2004 18:56,20/08/2027 18:56
-7313b4b2-2f66-46f3-b547-27374cd7ee84,ntacms.org,available,10.79,14.99,high,low,6,namesilo,,
+7313b4b2-2f66-46f3-b547-27374cd7ee84,ntacms.org,available,8.5,11.2,high,low,6,cloudflare,,
 514909d4-f75f-4c72-bbaf-21721c5cd16b,biogender.org,available,14,,high,low,9,unstoppable,,
 ade9faac-e768-419b-b889-46f3d84bb95f,pieces.org,resell,,,high,medium,6,Porkbun LLC,02/07/2001 10:35,02/07/2028 10:35
 a257da74-df5b-4192-a40f-e3f3394578b0,relyric.org,available,6.85,11.59,high,low,7,spaceship,,
@@ -772,9 +806,12 @@ eaf2be67-bc0e-4c40-bcff-d7a40d666fd5,leafful.org,available,6.85,11.59,high,low,7
 ae50f89d-d861-4185-85a0-66ee7572488f,pennant.org,resell,,,high,low,7,,,
 4e5cf78d-4008-42de-a5d7-be3eb9c6c055,espouser.org,available,10.79,14.99,high,low,8,namesilo,,
 9f20094a-f83c-48a4-9d8c-6e15368760c7,superfamily.org,resell,,,high,low,11,,,
+91cd035c-ce28-4132-bb1d-ce93e59e16cd,cumulonimbus.org,resell,,,high,low,12,DropCatch.com 451 LLC,18/08/2026 15:15,18/08/2027 15:15
 b03e4401-d039-4337-a429-6edd3ef062da,envelogram.org,available,6.85,11.59,high,low,10,spaceship,,
 bf72a2c2-ba60-42b8-b589-bbd0b405ed2b,macrobiome.org,available,6.85,11.59,high,low,10,spaceship,,
 8caa3a00-62d9-4bba-9191-d9b4c553efd1,ethicality.org,resell,,,high,low,10,,,
+19991cc5-fff6-4b15-925d-a39d14afb98c,scolion.org,available,14,11.64,high,low,7,unstoppable,,
+6dea6665-463a-425a-a6cf-954d02f4aa1f,drawshave.org,available,6.85,11.59,high,low,9,spaceship,,
 f52cced9-84c3-4c1e-a4df-675c8e30900e,chorten.org,available,10.79,14.99,high,low,7,namesilo,,
 8c5f5dbf-7420-4fd4-85b7-f39e9c033135,priggishly.org,available,6.85,11.59,high,low,10,spaceship,,
 2b985148-b81a-4d69-b1fc-71eae009aa43,gaffing.org,available,10.79,14.99,high,low,7,namesilo,,
@@ -786,10 +823,12 @@ ee354a49-e8cc-4bdb-9204-8c496584858b,cuspule.org,available,10.79,14.99,high,low,
 90045df3-0c29-42b0-86a0-ddd275934454,sanctitude.org,available,6.85,11.59,high,low,10,spaceship,,
 cfa3af8d-b8b4-4b70-b29e-846128d04019,supermast.org,available,14,,high,low,9,unstoppable,,
 4e955ed6-3c81-46c8-b0b2-1795c0f8088b,desmosterol.org,available,6.85,11.59,high,low,11,spaceship,,
+369c2d77-8b4f-40b7-ad26-ef35d1f72b85,intercrater.org,available,6.85,11.59,high,low,11,spaceship,,
 3923be3f-7221-4850-a04f-93599ebb6b65,sailable.org,available,10.79,14.99,high,low,8,namesilo,,
 d89f9d19-4b84-4c40-b2d1-e06490359d92,lairdship.org,available,8.5,11.2,high,low,9,cloudflare,,
 de5f7e70-285e-49e6-946a-0de6a58f0c7e,vulturous.org,available,10.79,14.99,high,low,9,namesilo,,
 77f28cb2-4e1b-47d9-bc90-c6220b8c705a,intermarrying.org,available,7.99,11.64,high,high,13,dynadot,,
+b216f7a9-43aa-4859-a3bb-e3428f0d3780,megawealth.org,available,14,,high,low,10,unstoppable,,
 43d79e5c-f4bb-49d6-9be2-620ceae16583,stiffener.org,available,8.5,11.2,high,low,9,cloudflare,,
 dcac8ebc-de4d-4a72-a5e3-23f018d397f4,nicking.org,available,8.5,11.2,high,low,7,cloudflare,,
 30e7de5b-92d7-46f5-b6cb-1af9a224131c,abwatt.org,available,6.85,11.59,high,low,6,spaceship,,
@@ -831,7 +870,7 @@ e4c29243-ddf8-4fd6-91ca-9dedbff1c7b8,viridite.org,available,6.85,11.59,high,low,
 e8024d08-06a2-42bd-bb65-a860449e8e1b,phytoseiid.org,available,8.5,11.2,high,low,10,cloudflare,,
 b1e163b5-cd84-4522-9960-6048e2faaacc,hexene.org,available,14,,high,low,6,unstoppable,,
 47de03df-0249-449a-bf9d-3d80f18a4aa5,patrikin.org,available,8.5,11.2,high,low,8,cloudflare,,
-bcc7de27-164d-41cc-ab9a-0dead1a1c2fe,temperamentally.org,available,10.79,14.99,high,high,15,namesilo,,
+bcc7de27-164d-41cc-ab9a-0dead1a1c2fe,temperamentally.org,available,14,14.99,high,high,15,unstoppable,,
 93301e36-0b9e-4443-8cf8-f0f7b42b5908,troland.org,available,10.79,14.99,high,low,7,namesilo,,
 161ff843-6160-46e1-863e-b67caec234f7,dominantly.org,available,6.85,11.59,high,low,10,spaceship,,
 d1030d4a-ec59-4db7-9a62-715ee265f0f1,cybersurgical.org,available,14,,high,low,13,unstoppable,,
@@ -853,7 +892,7 @@ d889be19-3d3d-4fe6-872c-d53e20f9536d,horsefish.org,available,10.79,14.99,high,lo
 06d2caa5-bc1c-4e4c-94ad-dfba1e140021,nitramine.org,available,14,,high,low,9,unstoppable,,
 70f1f4a3-fd24-4dcc-8046-061a8a323eaa,linum.org,resell,,,high,low,5,,,
 294b0b1b-3c39-4b4b-a31b-aaa572232a70,ostracize.org,available,7.99,11.64,high,low,9,dynadot,,
-998e9453-28e3-4e52-b024-0e50514dc5f5,trunkmaking.org,available,,,high,low,11,,,
+998e9453-28e3-4e52-b024-0e50514dc5f5,trunkmaking.org,available,7.98,18.98,high,low,11,namecheap,,
 bf375096-c298-4fe2-bbeb-c4d2dbe90f84,ecoprotection.org,resell,,,high,low,13,,,
 f165f074-b7d4-4f87-ba77-5b2b53cbbcc3,sponsors.org,resell,,,high,low,8,"NameCheap, Inc.",28/03/2021 14:31,28/03/2027 14:31
 674e3811-fd30-4b46-854f-ff07c6ad5e46,communalism.org,resell,,,high,low,11,"Network Solutions, LLC",19/02/2018 14:30,19/02/2027 14:30
@@ -865,12 +904,15 @@ f165f074-b7d4-4f87-ba77-5b2b53cbbcc3,sponsors.org,resell,,,high,low,8,"NameCheap
 78fc8780-2644-46d3-825d-1f860ff470e6,renervation.org,available,8.5,11.2,high,low,11,cloudflare,,
 d16a510d-2023-4e0f-a792-cb50310176df,superdoctor.org,resell,,,high,low,11,,,
 53a649e2-6189-4578-bf01-705dda1c6ef9,analgesic.org,resell,,,high,low,9,Tucows Domains Inc.,19/10/1999 09:53,19/10/2027 09:53
+1c87d846-8f28-462c-abdf-4509c69f535f,sabbatum.org,available,7.49,15.99,high,low,8,godaddy,,
 e002a0d1-5732-4a8f-b081-f8ea7e14abd6,outbustle.org,available,6.85,11.59,high,low,9,spaceship,,
 a139728c-d540-4b53-bd94-9090b5113450,baitcaster.org,available,6.85,11.59,high,low,10,spaceship,,
 432f0ab9-0004-43f7-89be-e8cccfc33cf7,autoregulate.org,available,6.85,11.59,high,low,12,spaceship,,
 5c502a60-184d-4344-bc25-fba891f48bba,curvacious.org,available,10.79,14.99,high,low,10,namesilo,,
 b776ea3d-1504-4821-abb2-5a2a3d6da95b,tapes.org,resell,,,high,low,5,Tucows Domains Inc.,09/12/1999 19:31,09/12/2027 19:31
 76479f4c-5ab0-4c0a-a529-48edf82b8578,alterant.org,available,6.85,11.59,high,low,8,spaceship,,
+40a67fe0-f847-47e0-aeb1-e2b942cc0df4,airponics.org,available,10.79,14.99,high,low,9,namesilo,,
+479591ad-3c52-45cf-9d81-30cd9691d598,bibliolatry.org,available,6.85,11.59,high,low,11,spaceship,,
 c8f3bc8d-3163-49b5-8cbc-7cb5413013fd,xenolect.org,available,10.79,14.99,high,low,8,namesilo,,
 3fc15ff4-a91b-43ad-9932-ffa591901ed5,hemiditone.org,available,6.85,11.59,high,low,10,spaceship,,
 899446eb-e6f9-47d6-900f-05c7f171aa0d,toboggannist.org,available,6.85,11.59,high,low,12,spaceship,,
@@ -893,7 +935,7 @@ a690751d-c374-4696-ac21-b1c43ed4ee7a,desireful.org,available,8.5,11.2,high,low,9
 23af35b2-df3a-408f-92dc-e6348d2742b6,weedkiller.org,resell,,,high,low,11,"GoDaddy.com, LLC",07/07/2022 04:47,07/07/2027 04:47
 84cf78f1-eb74-4654-bae6-43f34715c7d6,ballotless.org,available,,,high,low,10,,,
 87f9dbe9-f666-41f7-b418-89af713c186c,codec.org,resell,,,high,low,5,Porkbun LLC,28/06/2001 10:46,28/06/2028 10:46
-98f8c165-46c4-4d23-bde7-32104cdfee72,itemset.org,available,8.48,18.98,high,low,7,namecheap,,
+98f8c165-46c4-4d23-bde7-32104cdfee72,itemset.org,available,6.85,11.59,high,low,7,spaceship,,
 239e794c-22c4-4a76-a3ab-ddc755b7a6f3,surtitles.org,available,,,high,low,9,,,
 9bf021ad-9c91-40fe-922e-20e0964b7327,boet.org,resell,,,high,low,4,,,
 5d8647e4-c391-48b7-b3a1-8c493cf1c30d,poss.org,resell,,,high,low,4,,,
@@ -922,6 +964,7 @@ d33626e4-0a0f-4b97-88b2-966f0c931369,propenyl.org,available,6.85,11.59,high,low,
 5696daa7-21af-4a90-a5c3-a33bef3dcad7,clam.org,resell,,,high,low,4,Porkbun LLC,28/06/2001 11:01,28/06/2028 11:01
 b6f4ef82-61b0-4df0-af98-9469e554cba8,khamseen.org,available,6.85,11.59,high,low,8,spaceship,,
 bd57cbf9-b5b6-448a-9d82-d32ea96d92a1,massiveness.org,available,8.5,11.2,high,low,11,cloudflare,,
+b38bd39d-0ab6-4dd4-bf4a-d3e93b8763d3,drawerful.org,available,6.85,11.59,high,low,9,spaceship,,
 f654c7f8-14ac-45b2-8d7d-5fbadae2a697,exponentiate.org,available,10.79,14.99,high,low,12,namesilo,,
 05d8e8c7-a365-42ee-8c0d-f6a97d19a88e,stepwise.org,resell,,,high,low,8,"GoDaddy.com, LLC",23/04/2017 14:30,23/04/2028 14:30
 58e2da72-fb11-4e19-9fad-ee4f016e8e23,chemotherapeutic.org,available,9.99,14.99,high,high,16,namesilo,,
@@ -956,46 +999,3 @@ a9619dc7-eafd-41f4-ac18-ac9b059f8297,dumbfounder.org,available,8.48,18.98,high,l
 210b92d3-ee8d-4014-8648-83df6b04b2c4,intriguant.org,available,10.79,14.99,high,low,10,namesilo,,
 7333c5ad-5079-4028-92e2-19756211e670,clashscore.org,available,7.98,11.84,high,low,10,porkbun,,
 70f87a47-228c-469c-86b7-06aa13f9330d,loong.org,resell,,,high,low,5,,,
-dacbc232-e075-4e54-b644-522e336d3e46,excussion.org,available,8.48,18.98,high,low,9,namecheap,,
-27454937-e2d6-4a32-aff9-6767ec1fe947,broidering.org,available,6.85,11.59,high,low,10,spaceship,,
-bff57b9e-075a-4152-830c-97ab005141fb,isoclinic.org,available,7.98,11.84,high,low,9,porkbun,,
-a5949b9d-e0e9-4945-9299-0f7c272165a0,serenader.org,available,9.99,14.99,high,low,9,namesilo,,
-373fd5d2-7bbd-4b33-95db-f3c77caede48,paternalize.org,available,8.48,18.98,high,low,11,namecheap,,
-83078579-bcf4-40b3-acce-45825528b200,prelay.org,available,8.5,11.2,high,low,6,cloudflare,,
-30ece0d7-6a40-4bbd-a84f-e94425d9a56c,overreporter.org,available,6.85,11.59,high,low,12,spaceship,,
-1ac76908-01c8-47d4-ad28-767dbd8977d1,thermoscope.org,available,9.99,14.99,high,low,11,namesilo,,
-b921fa98-b8c0-4cfd-8cb4-24ceaed6d5b6,argonlike.org,available,14,11.64,high,high,9,unstoppable,,
-efa70e3f-5db7-4691-97d7-f34fb8b63aac,nodular.org,resell,,,high,low,7,,,
-b2a8f5ba-3303-42dc-99df-68474b3e121e,dupiaza.org,available,9.99,14.99,high,low,7,namesilo,,
-aef63484-54d9-4b63-9a31-d01980e6f4c3,tabulatable.org,available,8.5,11.2,high,low,11,cloudflare,,
-0722cf78-1e65-460a-8d49-8a5327e3767e,obeche.org,available,7.99,11.64,high,low,6,dynadot,,
-d31676b7-0004-40de-817a-94ea25c8672a,elegise.org,available,8.5,11.2,high,low,7,cloudflare,,
-6f3a43e6-669c-409d-841f-0be7c146f79b,blasphemy.org,resell,,,high,low,9,"GoDaddy.com, LLC",19/02/1999 05:00,19/02/2027 05:00
-64ac41a2-52e3-43ae-ae21-752be412afe9,halosulfite.org,available,8.5,11.2,high,low,11,cloudflare,,
-fb82bb78-aa85-441e-87d3-997de3951678,vauntingly.org,available,14,11.2,high,low,10,unstoppable,,
-145fa982-feeb-4ba2-98d0-3d6c76d4370b,dually.org,resell,,,high,low,6,,,
-9675dda5-72f7-47b7-9100-929abab2d681,windburnt.org,available,6.85,11.59,high,low,9,spaceship,,
-cd213a7e-ab66-4e83-ba32-538059fa7eb1,aeroallergy.org,available,14,,high,low,11,unstoppable,,
-a1ccbe26-064d-4e93-8cf1-b6b6b073109f,candlepower.org,resell,,,high,low,11,"GoDaddy.com, LLC",07/04/2021 02:51,07/04/2027 02:51
-677f36bd-ddad-4fd4-867c-83808aeb6a7d,oratorize.org,available,10.79,14.99,high,low,9,namesilo,,
-7db9fe14-69d9-4ea5-931f-567db12f49f1,polysurgery.org,available,10.79,14.99,high,low,11,namesilo,,
-05761342-0263-48da-921d-827654d6bc73,disenshroud.org,available,6.85,11.59,high,low,11,spaceship,,
-4e497525-354f-44b4-bf94-890ff3bd2b3a,dishonored.org,resell,,,high,low,10,Dynadot Inc,24/04/2026 21:20,24/04/2027 21:20
-f61938cf-fea5-4340-919d-84f0de623f80,bodypopper.org,available,10.79,14.99,high,low,10,namesilo,,
-3de9ed50-1bec-440d-b7df-df59d1cfb947,proclaimer.org,resell,,,high,low,10,"GoDaddy.com, LLC",08/10/2018 14:33,08/10/2029 14:33
-7b33177a-ec8f-4638-8f21-f645b0e568a1,schussboom.org,available,8.5,11.2,high,low,10,cloudflare,,
-f87f972a-5020-407f-861f-b4cdcf459aea,diafiltrate.org,available,10.79,14.99,high,low,11,namesilo,,
-dee92c7f-e211-402d-9498-e59c80f04c49,guardhouse.org,resell,,,high,low,10,,,
-19ed7a78-0461-49ec-a2b5-045fec35b150,criticess.org,available,14,,high,low,9,unstoppable,,
-2f1ad15f-57d3-4367-b059-1467cb4ec7ff,skurry.org,available,6.85,11.59,high,low,6,spaceship,,
-30af0c89-e7e5-4daa-b3d0-da87d70379a7,twizzly.org,available,10.79,14.99,high,low,7,namesilo,,
-92804e16-5f48-4f91-9669-be4f637a111b,thankies.org,available,14,14.99,high,low,8,unstoppable,,
-cd7c84ee-2a5d-439c-b050-146e66f21478,breasting.org,available,7.49,15.99,high,low,9,godaddy,,
-556d9d29-9bb4-4514-b7ab-cae9dcf9946c,reequipment.org,available,8.5,11.2,high,low,11,cloudflare,,
-3085c961-15f7-42d9-8b17-c417cbbd3dde,underpin.org,resell,,,high,low,8,"Spaceship, Inc.",10/05/2017 14:30,10/05/2027 14:30
-00601f0a-49da-40da-a953-175db54ad438,rattline.org,available,10.79,14.99,high,low,8,namesilo,,
-12f00082-aff1-4a57-af5f-01c15fcd8ce7,mavourneen.org,available,8.48,18.98,high,low,10,namecheap,,
-4a8363f5-ca93-4a20-8e18-da647f026631,smily.org,resell,,,high,medium,5,,,
-0a90d9cc-f795-4ada-acb7-ccaf5b5dc909,phonologic.org,available,6.85,11.59,high,low,10,spaceship,,
-e1bf780e-3c67-4fd7-9939-c10de44a9181,coalescing.org,resell,,,high,low,10,Domainamania.com LLC,21/02/2019 14:30,21/02/2027 14:30
-608d9379-ccec-4e87-9854-54bc27c092d8,funded.org,resell,,,high,low,6,1API GmbH,26/09/2003 17:34,26/09/2028 17:34
