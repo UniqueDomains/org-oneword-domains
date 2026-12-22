@@ -1,14 +1,14 @@
-# 59,807 Available One-Word .org Domains
+# 62,070 Available One-Word .org Domains
 
-59,807 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,377 .org sales in the last 12 months, median $860.
+62,070 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,374 .org sales in the last 12 months, median $860.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 59,807 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (15,817 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (82,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,304)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
+**[See all 62,070 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (16,578 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (85,198 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
 
 **How many one-word .org domains are still available?**
 
-59,807 of the 107,868 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+62,070 of the 110,430 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .org domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $6.85, and renews at $11.59.
 
 **What do .org domains sell for?**
 
-2,377 .org sales in the last 12 months, median $860.
+2,374 .org sales in the last 12 months, median $860.
 
 ## Download
 
@@ -38,28 +38,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-
 
 The first 20 names of the file in alphabetical order.
 
-| domain          | status    | purchase_price | renewal_price | demand | length |
-| --------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abjection.org   | available | $10.79         | $14.99        | low    | 9      |
-| abrachia.org    | available | $10.79         | $14.99        | low    | 8      |
-| abundaunce.org  | available | $10.79         | $14.99        | low    | 10     |
-| abwatt.org      | available | $6.85          | $11.59        | low    | 6      |
-| acarpous.org    | available | $6.85          | $11.59        | low    | 8      |
-| accepts.org     | resell    | —              | —             | low    | 7      |
-| accoupled.org   | available | —              | —             | low    | 9      |
-| accourages.org  | available | —              | —             | low    | 10     |
-| acquisitor.org  | available | $14            | —             | low    | 10     |
-| acquital.org    | available | $8.48          | $18.98        | low    | 8      |
-| actinophage.org | available | $10.79         | $14.99        | low    | 11     |
-| actuators.org   | resell    | —              | —             | low    | 9      |
-| adamantly.org   | resell    | —              | —             | low    | 9      |
-| addressor.org   | available | $6.85          | $11.59        | low    | 9      |
-| adermin.org     | available | $6.85          | $11.59        | low    | 7      |
-| adikar.org      | available | $10.79         | $14.99        | low    | 6      |
-| adrenalism.org  | available | $10.79         | $14.99        | low    | 10     |
-| advertency.org  | available | $6.85          | $11.59        | low    | 10     |
-| aerosolizer.org | available | $10.79         | $14.99        | low    | 11     |
-| affusion.org    | available | $14            | $11.59        | low    | 8      |
+| domain           | status    | purchase_price | renewal_price | demand | length |
+| ---------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abjection.org    | available | $10.79         | $14.99        | low    | 9      |
+| abrachia.org     | available | $10.79         | $14.99        | low    | 8      |
+| abundaunce.org   | available | $10.79         | $14.99        | low    | 10     |
+| abwatt.org       | available | $6.85          | $11.59        | low    | 6      |
+| acarpous.org     | available | $6.85          | $11.59        | low    | 8      |
+| accepts.org      | resell    | —              | —             | low    | 7      |
+| accoupled.org    | available | —              | —             | low    | 9      |
+| accourages.org   | available | —              | —             | low    | 10     |
+| acquisitor.org   | available | $14            | —             | low    | 10     |
+| acquital.org     | available | $8.48          | $18.98        | low    | 8      |
+| actinophage.org  | available | $10.79         | $14.99        | low    | 11     |
+| actuators.org    | resell    | —              | —             | low    | 9      |
+| adamantly.org    | resell    | —              | —             | low    | 9      |
+| adikar.org       | available | $10.79         | $14.99        | low    | 6      |
+| adrenalism.org   | available | $10.79         | $14.99        | low    | 10     |
+| advertency.org   | available | $6.85          | $11.59        | low    | 10     |
+| aerosolizer.org  | available | $10.79         | $14.99        | low    | 11     |
+| affusion.org     | available | $14            | $11.59        | low    | 8      |
+| afrofeminist.org | available | $6.85          | $11.59        | low    | 12     |
+| afterfeast.org   | available | $10.79         | $14.99        | low    | 10     |
 
 ## What is in the data
 
