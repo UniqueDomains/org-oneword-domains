@@ -1,14 +1,14 @@
-# 68,670 Available One-Word .org Domains
+# 71,240 Available One-Word .org Domains
 
-68,670 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,359 .org sales in the last 12 months, median $860.
+71,240 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,354 .org sales in the last 12 months, median $860.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 68,670 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (19,913 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (92,404 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (29,779)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
+**[See all 71,240 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
 
 **How many one-word .org domains are still available?**
 
-68,670 of the 117,355 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+71,240 of the 120,254 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .org domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $6.85, and renews at $11.59.
 
 **What do .org domains sell for?**
 
-2,359 .org sales in the last 12 months, median $860.
+2,354 .org sales in the last 12 months, median $860.
 
 ## Download
 
@@ -40,13 +40,13 @@ The first 20 names of the file in alphabetical order.
 
 | domain           | status    | purchase_price | renewal_price | demand | length |
 | ---------------- | --------- | -------------- | ------------- | ------ | ------ |
+| ablush.org       | available | $6.85          | $11.59        | low    | 6      |
 | abrachia.org     | available | $10.79         | $14.99        | low    | 8      |
 | abundaunce.org   | available | $10.79         | $14.99        | low    | 10     |
 | accepts.org      | resell    | —              | —             | low    | 7      |
 | accoupled.org    | available | —              | —             | low    | 9      |
 | accourages.org   | available | —              | —             | low    | 10     |
 | acquisitor.org   | available | $14            | —             | low    | 10     |
-| acquital.org     | available | $8.48          | $18.98        | low    | 8      |
 | actinophage.org  | available | $10.79         | $14.99        | low    | 11     |
 | actuators.org    | resell    | —              | —             | low    | 9      |
 | adamantly.org    | resell    | —              | —             | low    | 9      |
