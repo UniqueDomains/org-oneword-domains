@@ -1,14 +1,14 @@
-# 87,276 Available One-Word .org Domains
+# 92,076 Available One-Word .org Domains
 
-87,276 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,371 .org sales in the last 12 months, median $898.
+92,076 one-word .org names are free to register today. Cheapest first year $6.85 at Spaceship, renewal $11.59 there. 2,369 .org sales in the last 12 months, median $898.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 87,276 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (27,911 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,997 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
+**[See all 92,076 names at unique.domains/tld/org](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_org_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/org-oneword-domains/raw/main/org.json) • [.com list (30,662 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (110,468 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/org-oneword-domains/stargazers)
 
 **How many one-word .org domains are still available?**
 
-87,276 of the 137,768 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+92,076 of the 142,920 .org names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .org domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $6.85, and renews at $11.59.
 
 **What do .org domains sell for?**
 
-2,371 .org sales in the last 12 months, median $898.
+2,369 .org sales in the last 12 months, median $898.
 
 ## Download
 
